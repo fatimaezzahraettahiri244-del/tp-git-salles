@@ -1,0 +1,2 @@
+Salle A 08:00-10:00 | Occupee
+Salle B 10:00-12:00 | Libre
